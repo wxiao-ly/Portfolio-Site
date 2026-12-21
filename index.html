@@ -1,250 +1,285 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" id="top">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Winnie Xiao’s portfolio: financial mathematics, finance operations at Ohio State, and applied analytics projects.">
-<title>Winnie Xiao | Data & Finance Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Winnie Xiao, financial mathematics student at Ohio State. Selected work in finance operations and applied analytics.">
+<title>Winnie Xiao — Selected Work</title>
 <style>
-/* Blush stationery palette. Text contrast is independent of accent tint. */
 :root {
-  --paper: #fffaf8; --ink: #35202c; --muted: #624553;
-  --accent: #873655; --line: #e4c9d2; --card: #fffdfb;
-  --shadow: 0 18px 46px #55213d13; --max: 1120px;
-  --serif: Georgia, "Times New Roman", serif;
+  --cream:#fff9f5; --pink:#f6d8e1; --pale:#fdf0f2; --berry:#781f47;
+  --ink:#34202d; --muted:#624453; --rule:#c9a4b2;
+  --serif:Georgia,"Times New Roman",serif;
+  --mono:ui-monospace,"SFMono-Regular",Consolas,monospace;
 }
-*, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
-body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.65 system-ui, -apple-system, sans-serif; }
-h1, h2, h3, p, figure { margin-top: 0; }
-h1, h2, .display { font-family: var(--serif); font-weight: 400; letter-spacing: -.055em; line-height: 1.03; }
-h1 { font-size: clamp(3.35rem, 7.4vw, 6.45rem); margin-bottom: 1.2rem; }
-h1 span { color: var(--accent); }
-h2 { font-size: clamp(2.5rem, 5.5vw, 4.5rem); margin-bottom: 1.15rem; }
-h3 { line-height: 1.26; }
-a { color: inherit; }
-:where(a,button,summary):focus-visible { outline: 3px solid #7a214e; outline-offset: 4px; }
-.wrap { width: min(var(--max), calc(100% - 3rem)); margin: auto; }
-.skip { position: fixed; z-index: 10; top: .55rem; left: .55rem; padding: .4rem .8rem; background: #fff; transform: translateY(-200%); }
-.skip:focus { transform: none; }
+* { box-sizing:border-box }
+html { scroll-padding-top:5.2rem; scroll-behavior:smooth }
+body { margin:0; background:var(--cream); color:var(--ink); font:1rem/1.62 system-ui,-apple-system,sans-serif }
+a { color:inherit; text-underline-offset:.22em }
+:where(a,button,summary):focus-visible { outline:3px solid #80143e; outline-offset:4px }
+h1,h2,h3,p,figure { margin:0 }
+p + p { margin-top:.9rem }
+.frame { width:min(1130px,calc(100% - 4rem)); margin-inline:auto }
+.skip { position:fixed; z-index:10; left:1rem; top:1rem; padding:.55rem; background:white; transform:translateY(-200%) }
+.skip:focus { transform:none }
+.mini { font:700 .74rem/1.45 var(--mono); text-transform:uppercase; letter-spacing:.055em }
+.mast { position:sticky; top:0; z-index:5; background:var(--cream); border-bottom:1px solid var(--rule) }
+.mast-inner { height:66px; display:flex; align-items:center; justify-content:space-between; gap:.55rem }
+.brand { font-family:var(--serif); font-weight:700; color:var(--berry); text-decoration:none; font-size:1.17rem; white-space:nowrap }
+.brand-short { display:none }
+nav { display:flex; gap:clamp(.6rem,3vw,2.5rem) }
+nav a { font-size:.88rem; font-weight:650; min-height:44px; display:inline-flex; align-items:center; gap:.33rem; text-decoration:none }
+nav a[aria-current] { color:var(--berry); text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:.45em }
+.nav-num { font:650 .67rem var(--mono); color:var(--berry) }
+.progress { height:3px; position:absolute; bottom:-1px; left:0; width:100%; transform:scaleX(0); transform-origin:left; background:var(--berry) }
 
-/* Sticky, scroll-aware navigation */
-.top { position: sticky; top: 0; z-index: 5; background: #fffaf8f7; border-bottom: 1px solid var(--line); backdrop-filter: blur(12px); }
-.top-inner { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: .6rem; }
-.logo { display: inline-flex; align-items: center; gap: .57rem; text-decoration: none; font: 1.18rem var(--serif); white-space: nowrap; }
-.monogram { width: 2rem; height: 2rem; display: grid; place-items: center; border-radius: 50%; background: #f4d9e2; color: #773354; font: 700 .68rem system-ui, sans-serif; letter-spacing: .06em; flex: 0 0 auto; }
-nav { display: flex; align-items: center; gap: clamp(.55rem, 2.6vw, 2rem); }
-nav a { padding: .38rem .48rem; font-size: .91rem; font-weight: 650; text-decoration: none; white-space: nowrap; color: var(--muted); border-radius: .35rem; }
-nav a:hover, nav a[aria-current] { background: #f6e0e8; color: #6b2c49; }
-.progress { position: absolute; left: 0; bottom: -1px; width: 100%; height: 3px; transform: scaleX(0); transform-origin: left; background: #a84b71; }
+/* Opening spread and its edges, not a set of interchangeable cards. */
+.cover { background:var(--pink); overflow:hidden; border-bottom:1px solid var(--rule) }
+.cover-frame { padding-top:clamp(2rem,5.5vw,5rem) }
+.cover-top,.cover-foot { display:flex; justify-content:space-between; flex-wrap:wrap; gap:.6rem 1rem }
+.cover-top { color:var(--berry) }
+.title-row { position:relative; margin:clamp(1.5rem,5vw,3rem) 0 0; min-height:0; isolation:isolate }
+h1 { font:400 clamp(4.35rem,13vw,11rem)/.83 var(--serif); letter-spacing:-.09em; padding:.02em .12em .105em 0; color:#571333; position:relative; z-index:1 }
+h1 span { white-space:nowrap }
+.cover-mark { position:absolute; z-index:0; width:clamp(110px,22vw,285px); height:auto; right:1%; top:-52%; pointer-events:none }
+.cover-foot { border-top:1px solid #a46c83; padding:1.35rem 0 clamp(2.25rem,5vw,3.65rem); align-items:start }
+.cover-foot .intro { font:400 clamp(1.18rem,2.5vw,1.82rem)/1.33 var(--serif); max-width:36rem; letter-spacing:-.017em; }
+.cover-foot a { color:var(--berry); font-weight:750; white-space:nowrap; margin-top:.28rem }
 
-/* Intro and a custom, lightweight graph-paper illustration */
-.hero { background: radial-gradient(ellipse at 83% 34%, #f7dde7 0, transparent 58%); padding: clamp(4rem, 9vw, 7.1rem) 0 clamp(3.6rem, 8vw, 6.8rem); }
-.hero-inner { display: grid; grid-template-columns: 1.1fr .9fr; align-items: center; gap: clamp(2.1rem, 7vw, 6rem); }
-.eyebrow { color: var(--accent); font-size: .85rem; font-weight: 740; letter-spacing: .05em; margin-bottom: .9rem; }
-.lead { font-size: clamp(1.04rem, 1.7vw, 1.22rem); color: var(--muted); max-width: 36rem; }
-.buttons { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.7rem; }
-.button { display: inline-flex; align-items: center; justify-content: center; background: var(--card); border: 1px solid var(--line); border-radius: .52rem; min-height: 44px; padding: .48rem .92rem; font-size: .95rem; font-weight: 700; text-decoration: none; color: var(--ink); }
-.button:hover { border-color: var(--accent); }
-.button.primary { background: #783052; color: #fff; border-color: #783052; }
-.button.primary:hover { background: #602343; }
-.folio { margin: 0; position: relative; isolation: isolate; aspect-ratio: 1.04; min-width: 0; border-radius: .6rem; background: #f9e7ee; border: 1px solid #d6a8bc; box-shadow: var(--shadow); overflow: hidden; color: #562940; }
-.folio svg { width: 100%; height: 100%; position: absolute; inset: 0; z-index: -1; }
-.folio .folio-tag { position: absolute; top: 8%; left: 8%; font-size: .76rem; font-weight: 730; letter-spacing: .09em; text-transform: uppercase; }
-.folio figcaption { position: absolute; bottom: 8%; left: 8%; right: 8%; display: flex; align-items: end; justify-content: space-between; gap: .65rem; line-height: 1.25; }
-.folio strong { font: 400 clamp(1.1rem, 2.6vw, 1.8rem) var(--serif); }
-.folio small { color: #6a4556; text-align: right; font-size: .78rem; }
-.orbit { transform-origin: 50% 50%; transform: rotate(var(--turn, 0deg)); }
+/* Research spreads have a running chapter number and distinct project treatments. */
+.chapter { padding:clamp(3.4rem,7.4vw,7rem) 0; border-bottom:1px solid var(--rule) }
+.chapter-head { display:grid; grid-template-columns:9.4rem minmax(0,1fr); align-items:start; gap:1.3rem; border-top:1px solid var(--rule); padding-top:.8rem; margin-bottom:clamp(1.8rem,4.2vw,3.65rem) }
+.chapter-head .mini { color:var(--berry); padding-top:.3rem }
+.chapter-head h2 { font:400 clamp(2.4rem,5.7vw,4.45rem)/1 var(--serif); letter-spacing:-.065em }
+.case { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(1.5rem,5vw,4.55rem); align-items:start }
+.case + .case { margin-top:2.5rem; padding-top:2.2rem; border-top:1px dashed var(--rule) }
+.case h3,.entry h3 { font-family:var(--serif); font-weight:400; letter-spacing:-.03em; line-height:1.14 }
+.case h3 { font-size:clamp(1.75rem,4vw,2.75rem); margin:.4rem 0 .8rem }
+.case .mini { color:var(--berry) }
+.case p:not(.mini), .entry p, .background-copy { max-width:43rem; color:var(--muted) }
+.case .price-note { font-size:.9rem }
+.audit { margin:0; background:var(--pale); border:1px solid var(--rule); padding:clamp(.9rem,2.5vw,1.4rem); }
+.audit figcaption { color:var(--muted); font-size:.88rem; margin-top:.68rem }
+.audit-header { display:flex; align-items:center; justify-content:space-between; gap:.4rem 1.1rem; flex-wrap:wrap; border-bottom:1px solid var(--rule); padding-bottom:.65rem }
+.audit-header .mini { color:var(--berry) }
+.js-only { display:none }
+.has-js .js-only { display:inline-flex }
+.toggle { flex-wrap:wrap; gap:.3rem }
+.toggle button { font:700 .82rem system-ui,sans-serif; min-height:42px; background:transparent; border:1px solid #b38399; color:var(--berry); padding:.28rem .58rem; cursor:pointer }
+.toggle button[aria-pressed=true] { background:var(--berry); border-color:var(--berry); color:white }
+.plot { display:grid; grid-template-columns:repeat(8,1fr); gap:.35rem; margin:.9rem 0 .72rem; }
+.plot i { display:block; height:clamp(14px,2.5vw,26px); border:1px solid #b9889f; background:#8c3059 }
+.audit[data-mode=exact] .plot i { background:transparent; border:1px dashed #b38399 }
+.readout { display:flex; align-items:baseline; gap:.5rem .7rem; flex-wrap:wrap; }
+.readout b { font:400 3.1rem/.95 var(--serif); color:var(--berry); letter-spacing:-.07em }
+.readout strong { font-size:.98rem }
+.specimen { border-block:1px solid var(--rule); padding:.8rem 0; margin:0 }
+.specimen .mini { color:var(--berry) }
+.specimen ol { padding-left:1.5rem; margin:.65rem 0 0; color:var(--ink) }
+.specimen li { padding:.15rem 0 }
+.specimen li::marker { color:var(--berry); font-family:var(--mono) }
 
-/* Main content: three treatments, one visual system */
-.panel { padding: clamp(3.8rem, 8.3vw, 7rem) 0; border-top: 1px solid var(--line); }
-.experience { background: #fff7f3; }
-.projects { background: #f9eaf0; }
-.about { background: #fffbf7; }
-.contact { background: #4b243b; color: #fff9fa; border-color: #4b243b; }
-.contact .eyebrow, .contact .lead { color: #f4d3e1; }
-.grid { display: grid; grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr); align-items: start; gap: clamp(1.6rem, 6vw, 5rem); }
-.timeline { border-top: 1px solid var(--line); }
-.role { padding: 1.4rem 0; border-bottom: 1px solid var(--line); }
-.role time, .category { color: #783750; font-weight: 700; font-size: .9rem; }
-.role h3, .project h3 { font-size: clamp(1.28rem, 2vw, 1.65rem); margin: .46rem 0; }
-.role p:last-child, .project p:last-child { margin-bottom: 0; }
-.tools { display: flex; flex-wrap: wrap; gap: .4rem; list-style: none; margin: 1rem 0 0; padding: 0; }
-.tools li { border-radius: .38rem; border: 1px solid #e6c9d4; padding: .14rem .55rem; color: #674052; font-size: .85rem; background: #fffdfb; }
-.project-grid { display: grid; grid-template-columns: 1.12fr .88fr; align-items: stretch; gap: 1rem; margin-top: 2rem; }
-.project { min-width: 0; background: var(--card); border: 1px solid var(--line); border-radius: .62rem; padding: clamp(1.1rem, 3vw, 1.8rem); box-shadow: 0 8px 26px #55213d08; }
-.demo { background: #f8e9ef; border: 1px solid #ecd6df; border-radius: .48rem; padding: .9rem; margin: 1.15rem 0 .8rem; }
-.view-select { display: flex; flex-wrap: wrap; gap: .42rem; margin-bottom: .86rem; }
-.view-select button { min-height: 40px; background: #fffaf8; color: #602944; border: 1px solid #d0a7b9; padding: .34rem .63rem; border-radius: .33rem; font: 700 .875rem system-ui, sans-serif; cursor: pointer; }
-.view-select button:hover { border-color: #783052; }
-.view-select button[aria-pressed=true] { background: #783052; color: #fff; border-color: #783052; }
-.demo-result { display: grid; grid-template-columns: auto 1fr; gap: .82rem; align-items: center; min-height: 5.5rem; }
-.demo-result .display { font-size: 3.55rem; color: #783052; min-width: 1.65ch; font-variant-numeric: lining-nums tabular-nums; }
-.demo-result strong { display: block; }
-.demo-result p { margin: 0; font-size: .93rem; color: #614351; }
-details { border-top: 1px solid var(--line); padding-top: .73rem; margin-top: 1rem; }
-summary { cursor: pointer; color: #6a2c4b; font-weight: 720; }
-details p { margin: .65rem 0 0; }
-.flow { display: flex; align-items: center; flex-wrap: wrap; gap: .47rem; margin: 1.25rem 0; font-size: .86rem; font-weight: 650; }
-.flow span { background: #f6e2eb; color: #5d344b; padding: .42rem .57rem; border-radius: .35rem; }
-.flow b { color: #8b4968; font-size: 1rem; }
-.facts { margin: 0; }
-.facts div { border-bottom: 1px solid var(--line); padding: .85rem 0; }
-.facts div:first-child { border-top: 1px solid var(--line); }
-.facts dt { font-weight: 750; }
-.facts dd { margin: 0; color: var(--muted); }
-.end { display: flex; justify-content: space-between; gap: .9rem; margin-top: 3.2rem; border-top: 1px solid #aa7890; padding-top: 1rem; color: #f4d3e1; font-size: .91rem; }
-section { scroll-margin-top: .6rem; }
-.js .reveal { transform: translateY(12px); transition: transform .45s ease-out; }
-.js .reveal.in { transform: none; }
+/* The experience section reads like a ledger rather than a marketing grid. */
+.ledger-panel { background:#f9e4eb }
+.ledger { border-top:1px solid #b68c9f }
+.entry { display:grid; grid-template-columns:minmax(7.6rem,.27fr) minmax(0,1fr); gap:.35rem 1.5rem; border-bottom:1px solid #b68c9f; padding:1.23rem 0 }
+.entry time { font:.78rem/1.5 var(--mono); color:var(--berry); padding-top:.32rem }
+.entry h3 { font-size:clamp(1.38rem,3vw,2.05rem) }
+.entry .org { color:var(--ink); font-weight:660; margin:.2rem 0 .5rem; }
+.entry p { font-size:.96rem }
+.about-body { display:grid; grid-template-columns:.87fr 1.13fr; gap:clamp(1.25rem,5vw,4.5rem) }
+.background-copy { font:400 clamp(1.16rem,2.1vw,1.55rem)/1.4 var(--serif) }
+.facts { margin:0 }
+.facts div { border-bottom:1px solid var(--rule); padding:.62rem 0 }
+.facts div:first-child { border-top:1px solid var(--rule) }
+.facts dt { font-weight:700 }
+.facts dd { margin:0; color:var(--muted) }
+footer { background:#521634; color:#fff8fa; padding:1.7rem 0 }
+.footer-inner { display:flex; align-items:center; justify-content:space-between; gap:.7rem 1.3rem; flex-wrap:wrap }
+.footer-inner a:focus-visible { outline-color:white }
+.footer-inner b { font:400 1.4rem var(--serif) }
+.footer-links { display:flex; flex-wrap:wrap; gap:.6rem 1.4rem; font-size:.92rem }
 
-@media (max-width: 760px) {
-  .wrap { width: calc(100% - 2rem); }
-  .top-inner { min-height: 60px; }
-  .hero-inner, .grid, .project-grid { grid-template-columns: 1fr; }
-  .hero-inner { gap: 2rem; }
-  .folio { max-width: 30rem; width: 100%; aspect-ratio: 1.23; }
-  .project-grid { margin-top: 1.2rem; }
+@media (max-width:760px) {
+  .frame { width:calc(100% - 2rem) }
+  .mast-inner { height:59px }
+  .chapter-head { grid-template-columns:1fr; gap:.32rem }
+  .case,.about-body { grid-template-columns:1fr }
+  .cover-mark { right:-.35rem; top:-35% }
+  .cover-foot { display:grid; grid-template-columns:1fr }
+  .cover-foot a { white-space:normal }
+  .nav-num { display:none }
 }
-@media (max-width: 445px) {
-  .logo .full { display: none; }
-  .top .wrap { width: calc(100% - 1.15rem); }
-  nav { gap: .27rem; }
-  nav a { font-size: .79rem; padding: .42rem .29rem; }
+@media (max-width:400px) {
+  .brand-short { display:inline }
+  .brand-full { display:none }
+  nav { gap:.65rem }
+  nav a { font-size:.78rem }
+  h1 { font-size:clamp(3.7rem,14.3vw,4.35rem) }
+  .entry { grid-template-columns:1fr }
+  .entry time { padding-top:0 }
 }
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  .orbit, .js .reveal { transform: none !important; transition: none !important; }
-}
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto } }
 </style>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
-<header class="top">
-<div class="wrap top-inner">
-<a class="logo" href="#home" aria-label="Winnie Xiao, home"><span class="monogram" aria-hidden="true">WX</span><span class="full">Winnie Xiao</span></a>
-<nav aria-label="Portfolio">
-<a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#background">Background</a><a href="#contact">Contact</a>
-</nav></div>
-<div class="progress" aria-hidden="true"></div>
+<header class="mast">
+  <div class="frame mast-inner">
+    <a class="brand" href="#top" aria-label="Winnie Xiao, home"><span class="brand-full">Winnie Xiao</span><span class="brand-short">WX</span></a>
+    <nav aria-label="Portfolio sections">
+      <a href="#work"><span class="nav-num" aria-hidden="true">01</span> Work</a>
+      <a href="#experience"><span class="nav-num" aria-hidden="true">02</span> Experience</a>
+      <a href="#about"><span class="nav-num" aria-hidden="true">03</span> About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+  <div class="progress" aria-hidden="true"></div>
 </header>
+
 <main id="content">
-<section id="home" class="hero">
-<div class="wrap hero-inner">
-<div><p class="eyebrow">Financial mathematics &amp; data analytics</p>
-<h1>Hi, I’m<br><span>Winnie Xiao.</span></h1>
-<p class="lead">I study financial mathematics at Ohio State and work in finance operations. I like tracing a number back to where it came from, whether it’s an expense claim or a hospital price.</p>
-<div class="buttons"><a class="button primary" href="#projects">Explore my projects</a><a class="button" href="#experience">See my experience</a></div></div>
-<figure class="folio">
-<div class="folio-tag">Winnie’s workbook</div>
-<svg viewBox="0 0 420 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-<defs>
-  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#c88ca8" stroke-opacity=".26"/></pattern>
-  <filter id="paper-shadow" x="-25%" y="-25%" width="160%" height="165%"><feDropShadow dx="2" dy="5" stdDeviation="6" flood-color="#703751" flood-opacity=".12"/></filter>
-</defs>
-<rect width="420" height="360" fill="url(#grid)"/>
-<g transform="rotate(10 214 168)"><rect x="117" y="103" width="204" height="127" rx="7" fill="#e9b4cc" stroke="#c482a3"/></g>
-<g class="orbit">
-  <g transform="rotate(-8 203 164)" filter="url(#paper-shadow)">
-    <rect x="98" y="94" width="209" height="143" rx="7" fill="#fffaf7" stroke="#d1a5b8"/>
-    <path d="M122 125H280M122 153H280M122 181H280M122 209H280M147 121V212M176 121V212M205 121V212M234 121V212M263 121V212" stroke="#eedee5"/>
-    <path d="M122 143V210H279" stroke="#bc8ba1" stroke-width="1.4" fill="none"/>
-    <path d="M127 193L151 183L178 191L203 158L225 170L249 145L276 133" stroke="#973d68" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="203" cy="158" r="4.2" fill="#973d68"/><circle cx="276" cy="133" r="4.2" fill="#973d68"/>
-  </g>
-  <g transform="translate(304 199) rotate(13)">
-    <circle r="37" fill="#fff4ed" stroke="#c693a5" stroke-dasharray="2.5 3"/>
-    <path d="M-6 18C2 6 1-11 1-17M-1 6C-11 7-16 1-17-6C-7-7-1-2-1 6ZM2 0C9 1 15-5 17-12C8-13 3-7 2 0Z" fill="none" stroke="#82405c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M1-15C-14-17-8-28 0-23C7-29 15-19 1-15Z" fill="#e8a9c0" stroke="#82405c" stroke-width="1.5"/>
-  </g>
-</g>
-</svg>
-<figcaption><strong>What do the numbers say?</strong><small>Columbus, Ohio</small></figcaption>
-</figure>
-</div></section>
-<section id="experience" class="panel experience" data-chapter>
-<div class="wrap grid reveal">
-<div><p class="eyebrow">Experience</p><h2>Finance &amp; analytics experience.</h2><p class="lead">Finance operations gave me practice checking whether the records agree before trusting the total.</p></div>
-<div class="timeline">
-<article class="role"><time datetime="2026-05">May 2026–present</time><h3>Compensation &amp; Disbursements Assistant</h3><p class="category">Ohio State University · Fisher College of Business</p><p>Review expense claims and approval records, reconcile transactions, and flag possible duplicate charges before disbursement.</p><ul class="tools"><li>Reconciliation</li><li>Expense review</li><li>Records validation</li></ul></article>
-<article class="role"><time datetime="2026-11">November 2026–present</time><h3>SQL &amp; Database Architecture Extern</h3><p class="category">Extern (Extern.com) · Breaking Games project</p><p>The project focuses on organizing CSV data into a SQL database and building a Q4 dashboard to evaluate marketing performance.</p></article>
-<article class="role"><time datetime="2026-11">January–November 2026</time><h3>Data Analytics Extern</h3><p class="category">Extern (Extern.com) · Pfizer project</p><p>Worked on a Pfizer-related data analytics project through Extern’s externship program.</p></article>
-</div></div></section>
-<section id="projects" class="panel projects" data-chapter>
-<div class="wrap reveal">
-<p class="eyebrow">Case studies</p><h2>Selected projects.</h2>
-<p class="lead">One project asks which records can be compared. The other asks how to find the passage that answers a question.</p>
-<div class="project-grid">
-<article class="project">
-<p class="category">Public-data audit · Python &amp; SQL</p><h3>Columbus MRI Price Audit</h3>
-<p>Two hospitals published prices for the same MRI. The audit tests whether the public records also support a comparison for the same insurance plan.</p>
-<div class="demo">
-<div class="view-select" role="group" aria-label="Compare matching rules"><button type="button" data-mode="carrier" aria-pressed="true">Insurer only</button><button type="button" data-mode="exact" aria-pressed="false">Insurer + plan</button></div>
-<div class="demo-result" aria-live="polite" aria-atomic="true"><span class="display" id="match-count">40</span><div><strong id="match-title">Candidate pairings</strong><p id="match-note">Matching by insurer name alone produced five candidates per procedure across eight MRI codes.</p></div></div>
-</div>
-<details><summary>What the price gap means</summary><p>For brain MRI without contrast, the published list prices were $1,782 and $1,961. The $179 difference compares list prices. With zero identical insurer-and-plan labels, the same-plan negotiated difference couldn’t be estimated. These are public disclosures, not patient bills.</p></details>
-</article>
-<article class="project">
-<p class="category">Document retrieval · Gradio</p><h3>PDF Question &amp; Answer App</h3>
-<p>A document interface for asking questions about an uploaded PDF. The app retrieves relevant passages before generating a response.</p>
-<div class="flow" aria-label="Upload PDF, find passages, generate answer"><span>Upload PDF</span><b aria-hidden="true">›</b><span>Find passages</span><b aria-hidden="true">›</b><span>Generate answer</span></div>
-<details><summary>How the app works</summary><p>The Gradio interface connects document retrieval to model backends, including Gemini, Mistral, and Phi-2. Retrieval narrows the context before the model answers. A reply can still be wrong if it retrieves the wrong passage, so the source text matters.</p></details>
-</article>
-</div></div></section>
-<section id="background" class="panel about" data-chapter>
-<div class="wrap grid reveal">
-<div><p class="eyebrow">Background</p><h2>My background.</h2><p class="lead">Financial mathematics gives me a way to reason about uncertainty. Working with real records has taught me to check what the numbers can actually support.</p></div>
-<dl class="facts"><div><dt>The Ohio State University</dt><dd>B.S. in Mathematics, financial mathematics · Expected May 2027</dd></div><div><dt>Virginia Tech</dt><dd>Prior undergraduate coursework before transferring to Ohio State</dd></div><div><dt>Interests</dt><dd>Financial analytics, data quality, and tools that make information easier to check</dd></div></dl>
-</div></section>
-<section id="contact" class="panel contact" data-chapter>
-<div class="wrap reveal"><p class="eyebrow">Contact</p><h2>Find me on GitHub.</h2><p class="lead">See my repositories and project updates on my GitHub profile.</p>
-<a class="button" href="https://github.com/wxiao-ly">GitHub · wxiao-ly</a>
-<footer class="end"><span>Winnie Xiao</span><a href="#home">Back to top</a></footer></div></section>
+  <section class="cover" aria-labelledby="name">
+    <div class="frame cover-frame">
+      <div class="cover-top mini"><span>Data &amp; finance portfolio</span><span>Columbus, Ohio</span></div>
+      <div class="title-row">
+        <h1 id="name"><span>Winnie</span> <span>Xiao</span></h1>
+        <svg class="cover-mark" viewBox="0 0 250 203" fill="none" aria-hidden="true">
+          <path d="M190 7c-26 46-37 94-18 181M165 60c-25 5-47-12-50-32 27-2 47 12 50 32Zm-4 25c15-15 43-19 60-4-13 18-42 17-60 4Zm2 30c-27 10-57 4-72-15 25-13 58-4 72 15Zm5 31c24-24 47-25 69-15-13 23-45 32-69 15Z" stroke="#a85678" stroke-width="1.15"/>
+          <circle cx="184" cy="95" r="87" stroke="#b26f8a" stroke-width=".75" stroke-dasharray="1.5 4"/>
+          <circle cx="184" cy="95" r="94" stroke="#b26f8a" stroke-width=".75"/>
+        </svg>
+      </div>
+      <div class="cover-foot">
+        <p class="intro">I study financial mathematics at Ohio State. My work starts with checking what the numbers actually represent.</p>
+        <a href="#work">Read my project notes</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" class="chapter" data-chapter aria-labelledby="work-title">
+    <div class="frame">
+      <header class="chapter-head"><p class="mini">01 / Work</p><h2 id="work-title">Project notes</h2></header>
+      <article class="case">
+        <div>
+          <p class="mini">01.A / Public data</p>
+          <h3>Can you compare two MRI prices?</h3>
+          <p>The Columbus MRI audit looked at eight outpatient MRI codes in two hospitals’ public files. A shared insurer name wasn’t enough to tell whether the rates applied to the same plan.</p>
+          <p class="price-note">The posted gross prices differed by $179 for one procedure. That difference is not an estimate of what a patient pays.</p>
+        </div>
+        <figure class="audit" id="audit" data-mode="insurer">
+          <div class="audit-header"><span class="mini">Match the records</span>
+            <div class="toggle js-only" role="group" aria-label="Matching rule">
+              <button type="button" data-audit="insurer" aria-pressed="true">Insurer only</button>
+              <button type="button" data-audit="plan" aria-pressed="false">Insurer + plan</button>
+            </div>
+          </div>
+          <div class="plot" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="readout" aria-live="polite" aria-atomic="true"><b id="count">40</b><strong id="count-label">candidate pairings</strong></div>
+          <figcaption id="audit-caption">Eight procedure codes, five apparent pairings each. None had an exact insurer-and-plan match.</figcaption>
+        </figure>
+      </article>
+      <article class="case">
+        <div>
+          <p class="mini">01.B / Applied software</p>
+          <h3>PDF Question &amp; Answer App</h3>
+          <p>A Gradio interface that retrieves relevant PDF passages before generating an answer. If it selects the wrong passage, the response can sound convincing and still miss the question.</p>
+        </div>
+        <figure class="specimen">
+          <figcaption class="mini">Document flow</figcaption>
+          <ol><li>Upload a PDF.</li><li>Retrieve passages related to the question.</li><li>Use those passages as context for the response.</li></ol>
+        </figure>
+      </article>
+    </div>
+  </section>
+
+  <section id="experience" class="chapter ledger-panel" data-chapter aria-labelledby="experience-title">
+    <div class="frame">
+      <header class="chapter-head"><p class="mini">02 / Experience</p><h2 id="experience-title">The work behind it</h2></header>
+      <div class="ledger">
+        <article class="entry"><time datetime="2026-05">May 2026–present</time><div>
+          <h3>Compensation &amp; Disbursements Assistant</h3>
+          <p class="org">Ohio State University · Fisher College of Business</p>
+          <p>Review expense claims and approval records, reconcile transactions, and flag possible duplicate charges before disbursement.</p>
+        </div></article>
+        <article class="entry"><time datetime="2026-11">November 2026–present</time><div>
+          <h3>SQL &amp; Database Architecture Extern</h3>
+          <p class="org">Extern · Breaking Games project</p>
+          <p>The project focuses on turning CSVs into a SQL database and a Q4 dashboard to evaluate marketing performance.</p>
+        </div></article>
+        <article class="entry"><time datetime="2026-11">January–November 2026</time><div>
+          <h3>Data Analytics Extern</h3>
+          <p class="org">Extern · Pfizer project</p>
+          <p>Worked on a Pfizer-related data analytics project through Extern’s program.</p>
+        </div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="chapter" data-chapter aria-labelledby="about-title">
+    <div class="frame">
+      <header class="chapter-head"><p class="mini">03 / Background</p><h2 id="about-title">About me</h2></header>
+      <div class="about-body">
+        <p class="background-copy">I’m interested in financial analytics and data quality, especially the point where a clean-looking number depends on a messy judgment about what to count.</p>
+        <dl class="facts">
+          <div><dt>The Ohio State University</dt><dd>B.S. in Mathematics, financial mathematics · Expected May 2027</dd></div>
+          <div><dt>Virginia Tech</dt><dd>Prior undergraduate coursework before transferring to Ohio State</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
 </main>
+<footer id="contact" data-chapter>
+  <div class="frame footer-inner"><b>Winnie Xiao</b><div class="footer-links"><a href="https://github.com/wxiao-ly">Find me on GitHub</a><a href="#top">Back to top</a></div></div>
+</footer>
 <script>
 (() => {
-  const sections = [...document.querySelectorAll('[data-chapter]')];
+  document.documentElement.classList.add('has-js');
+  const chapters = [...document.querySelectorAll('[data-chapter]')];
   const links = [...document.querySelectorAll('nav a')];
   const progress = document.querySelector('.progress');
-  const portfolio = document.querySelector('.folio');
-  const top = document.querySelector('.top');
-  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
-  let pending = false;
-  function update(){
-    const total = document.documentElement.scrollHeight - window.innerHeight;
-    progress.style.transform = 'scaleX(' + (total > 0 ? Math.max(0,Math.min(1,window.scrollY / total)) : 0) + ')';
-    const marker = top.offsetHeight + window.innerHeight * .27;
-    let chapter = '';
-    for (const section of sections) if (section.getBoundingClientRect().top <= marker) chapter = section.id;
-    if (total > 0 && window.scrollY >= total - 3) chapter = 'contact';
-    for (const link of links) {
-      if (link.hash === '#' + chapter) link.setAttribute('aria-current','location');
-      else link.removeAttribute('aria-current');
+  const mast = document.querySelector('.mast');
+  let framePending = false;
+
+  function updatePosition() {
+    const range = document.documentElement.scrollHeight - window.innerHeight;
+    const ratio = range > 0 ? Math.max(0, Math.min(1, window.scrollY / range)) : 0;
+    progress.style.transform = 'scaleX(' + ratio + ')';
+    let current = '';
+    for (const chapter of chapters) {
+      if (chapter.getBoundingClientRect().top <= mast.offsetHeight + window.innerHeight * .26) current = chapter.id;
     }
-    if (!reduce.matches) portfolio.style.setProperty('--turn', Math.min(window.scrollY * .035, 18) + 'deg');
-    pending = false;
+    if (range > 0 && window.scrollY >= range - 3) current = 'contact';
+    links.forEach(link => {
+      if (link.hash === '#' + current) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+    framePending = false;
   }
-  function queue(){if (!pending){pending=true;requestAnimationFrame(update);}}
-  window.addEventListener('scroll',queue,{passive:true});
-  window.addEventListener('resize',queue);
-  update();
-  if ('IntersectionObserver' in window && !reduce.matches) {
-    document.documentElement.classList.add('js');
-    const observer = new IntersectionObserver(entries => entries.forEach(entry => {
-      if(entry.isIntersecting){entry.target.classList.add('in');observer.unobserve(entry.target);}
-    }),{threshold:.06});
-    document.querySelectorAll('.reveal').forEach(section => observer.observe(section));
+  function requestUpdate() {
+    if (framePending) return;
+    framePending = true;
+    requestAnimationFrame(updatePosition);
   }
-  const modeButtons = [...document.querySelectorAll('[data-mode]')];
-  const results = {
-    carrier: ['40','Candidate pairings','Matching by insurer name alone produced five candidates per procedure across eight MRI codes.'],
-    exact: ['0','Exact plan matches','Requiring the same insurer and plan removed every candidate. That means the gap cannot be estimated, not that it was $0.']
+  window.addEventListener('scroll', requestUpdate, {passive:true});
+  window.addEventListener('resize', requestUpdate);
+  updatePosition();
+
+  const audit = document.getElementById('audit');
+  const toggles = [...document.querySelectorAll('[data-audit]')];
+  const states = {
+    insurer: ['40','candidate pairings','Eight procedure codes, five apparent pairings each. None had an exact insurer-and-plan match.'],
+    plan: ['0','verified label matches','No exact insurer-and-plan label matched across the two files. The negotiated gap can’t be estimated.']
   };
-  const outputs = ['match-count','match-title','match-note'].map(id => document.getElementById(id));
-  for (const button of modeButtons) button.addEventListener('click',() => {
-    for(const control of modeButtons) control.setAttribute('aria-pressed',String(control === button));
-    results[button.dataset.mode].forEach((value,i) => {outputs[i].textContent=value;});
-  });
+  toggles.forEach(button => button.addEventListener('click', () => {
+    const mode = button.dataset.audit;
+    const [count,label,description] = states[mode];
+    audit.dataset.mode = mode;
+    document.getElementById('count').textContent = count;
+    document.getElementById('count-label').textContent = label;
+    document.getElementById('audit-caption').textContent = description;
+    toggles.forEach(control => control.setAttribute('aria-pressed', String(control === button)));
+  }));
 })();
 </script>
-</body></html>
+</body>
+</html>
