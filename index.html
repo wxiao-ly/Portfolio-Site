@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Winnie Xiao’s portfolio: financial mathematics, finance operations at Ohio State, and applied analytics projects.">
+<title>Winnie Xiao | Data & Finance Portfolio</title>
+<style>
+:root{--paper:#f8f7f3;--ink:#18252d;--muted:#465a61;--accent:#205949;--light:#dcece2;--line:#ccd6d0;--card:#fffdf9;--nav:#f8f7f3f5;--max:1120px}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:5rem}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 system-ui,-apple-system,sans-serif}a{color:inherit}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #ba531d;outline-offset:4px}h1,h2,h3,p{margin-top:0}h1,h2,.display{font-family:Georgia,serif;font-weight:400;line-height:1.02;letter-spacing:-.055em}h1{font-size:clamp(3rem,7.9vw,7rem);margin-bottom:1.4rem}h2{font-size:clamp(2.65rem,6vw,5.2rem);margin-bottom:1.35rem}h3{line-height:1.22}.wrap{width:min(var(--max),calc(100% - 3rem));margin:auto}.skip{position:fixed;top:.5rem;left:.5rem;background:white;z-index:9;padding:.3rem 1rem;transform:translateY(-180%)}.skip:focus{transform:none}.top{position:sticky;top:0;z-index:5;background:var(--nav);border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}.top-inner{min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:.55rem}.logo{font-weight:750;text-decoration:none;white-space:nowrap}.logo .mobile{display:none}nav{display:flex;gap:clamp(.6rem,3vw,2.6rem);align-items:center}nav a{color:var(--muted);font-size:.88rem;text-decoration:none;font-weight:650;white-space:nowrap}nav a[aria-current]{color:var(--accent);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}.progress{position:absolute;bottom:-1px;left:0;height:3px;width:100%;transform:scaleX(0);transform-origin:left;background:#247760}.eyebrow{color:var(--accent);text-transform:uppercase;letter-spacing:.14em;font-weight:760;font-size:.81rem;margin-bottom:.95rem}.lead{font-size:clamp(1.03rem,2vw,1.23rem);color:var(--muted);max-width:44rem}.hero{position:relative;display:grid;align-items:center;min-height:min(760px,calc(100svh - 64px));padding:5.8rem 0 5rem;background:radial-gradient(ellipse at 83% 26%,#deeee4 0,transparent 57%)}.hero-inner{display:grid;grid-template-columns:1.25fr .8fr;align-items:center;gap:clamp(2rem,5vw,5rem)}.buttons{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:1.8rem}.button{font:inherit;font-size:.93rem;font-weight:700;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:.48rem;padding:.58rem .98rem;text-decoration:none;background:var(--card);color:var(--ink)}.button.primary{background:#205949;color:#fff;border-color:#205949}.button:hover{box-shadow:0 0 0 3px #20806a33}.folio{margin:0;position:relative;color:#edf9f3;aspect-ratio:4/4.1;border:1px solid #377b69;border-radius:1.1rem;background:#14392f;box-shadow:0 18px 54px #20383025;overflow:hidden;min-width:0}.folio svg{width:100%;height:100%;position:absolute;inset:0}.folio figcaption{position:absolute;bottom:10%;left:9%;right:9%;line-height:1.35;font-size:.94rem}.folio strong{display:block;font-size:1.05rem}.folio small{color:#b7dccc}.orbit{transform-origin:50% 50%;transition:transform .24s ease-out;transform:rotate(var(--turn,0deg))}.panel{padding:clamp(4rem,10vw,8rem) 0}.experience{background:#edf4ef}.projects{background:#f3eef8}.about{background:#f9efe4}.contact{background:#14392f;color:#f0faf3}.contact .eyebrow,.contact .lead{color:#c8e8d9}.grid{display:grid;grid-template-columns:minmax(0,.77fr) minmax(0,1.23fr);gap:clamp(1.5rem,5vw,4.4rem);align-items:start}.timeline{border-top:1px solid #aebfb5}.role{padding:1.45rem 0;border-bottom:1px solid #aebfb5}.role:last-child{margin-bottom:0}.role time,.category{color:var(--muted);font-size:.9rem;font-weight:650}.role h3,.project h3{font-size:clamp(1.25rem,2.5vw,1.65rem);margin:.45rem 0}.role p:last-child,.project p:last-child{margin-bottom:0}.tools{display:flex;gap:.45rem;flex-wrap:wrap;list-style:none;padding:0;margin:1.1rem 0 0}.tools li{font-size:.86rem;border:1px solid #c6d4ce;padding:.17rem .55rem;border-radius:.4rem;background:#fff9}.project-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:1rem;margin-top:2.1rem}.project{min-width:0;background:var(--card);border:1px solid #d7cde1;border-radius:.8rem;padding:clamp(1.05rem,3vw,1.85rem)}.projects .category,.projects .eyebrow{color:#59416f}.about .eyebrow{color:#724423}.demo{background:#efe9f5;border-radius:.55rem;padding:1rem;margin:1.1rem 0 .8rem}.view-select{display:flex;flex-wrap:wrap;gap:.44rem;margin-bottom:.85rem}.view-select button{color:#3d2b50;background:#fff;border:1px solid #9788a5;padding:.38rem .64rem;border-radius:.38rem;font:inherit;font-size:.83rem;font-weight:680;cursor:pointer}.view-select button[aria-pressed=true]{background:#432e59;border-color:#432e59;color:#fff}.demo-result{display:grid;grid-template-columns:auto 1fr;gap:.8rem;align-items:center;min-height:5rem}.demo-result .display{font-size:3.35rem;color:#432e59;min-width:1.8ch}.demo-result strong{display:block}.demo-result p{margin:0;font-size:.94rem;color:#4a3a57}details{border-top:1px solid #d7cde1;padding-top:.75rem;margin-top:.9rem}summary{font-weight:720;cursor:pointer}details p,details ul{margin:.55rem 0 0}.flow{display:flex;align-items:center;flex-wrap:wrap;gap:.55rem;margin:1.4rem 0;font-size:.85rem;font-weight:650}.flow span{background:#e4efe8;padding:.44rem .6rem;border:1px solid #cad9ce;border-radius:.36rem}.flow b{font-size:1rem;color:#58756d}.facts{margin:0}.facts div{border-bottom:1px solid #dac6b5;padding:.9rem 0}.facts div:first-child{border-top:1px solid #dac6b5}.facts dt{font-weight:750}.facts dd{margin:0;color:#514e49}.end{display:flex;justify-content:space-between;gap:1rem;margin-top:4.1rem;padding-top:1.2rem;border-top:1px solid #83a99b;color:#d2e5de;font-size:.9rem}section{scroll-margin-top:.7rem}.js .reveal{transition:transform .52s cubic-bezier(.22,.7,.2,1);transform:translateY(15px)}.js .reveal.in{transform:none}
+@media(max-width:760px){.wrap{width:calc(100% - 2rem)}.top-inner{min-height:57px}.hero{min-height:0;padding:4rem 0 3rem}.hero-inner,.grid,.project-grid{grid-template-columns:1fr}.folio{max-width:28rem;width:100%;aspect-ratio:1.22;margin-top:.5rem}.panel{padding:3.6rem 0}.project-grid{margin-top:1.2rem}.end{margin-top:2.5rem}}@media(max-width:435px){.logo .full{display:none}.logo .mobile{display:inline}nav{gap:.65rem}nav a{font-size:.78rem}.top .wrap{width:calc(100% - 1.35rem)}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.orbit,.js .reveal{transform:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="top">
+<div class="wrap top-inner">
+<a class="logo" href="#home" aria-label="Winnie Xiao, home"><span class="full">Winnie Xiao</span><span class="mobile">WX</span></a>
+<nav aria-label="Portfolio">
+<a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#background">Background</a><a href="#contact">Contact</a>
+</nav></div>
+<div class="progress" aria-hidden="true"></div>
+</header>
+<main id="content">
+<section id="home" class="hero">
+<div class="wrap hero-inner">
+<div><p class="eyebrow">Financial mathematics · Applied analytics</p>
+<h1>Hi, I’m<br>Winnie Xiao.</h1>
+<p class="lead">I study financial mathematics at Ohio State and work in finance operations. I like tracing a number back to where it came from, whether it’s an expense claim or a hospital price.</p>
+<div class="buttons"><a class="button primary" href="#projects">Explore my projects</a><a class="button" href="#experience">See my experience</a></div></div>
+<figure class="folio">
+<svg viewBox="0 0 400 365" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#b4dcca" stroke-opacity=".17"/></pattern></defs>
+<rect width="400" height="365" fill="url(#grid)"/>
+<g class="orbit" fill="none" stroke="#a5e2c4"><ellipse cx="200" cy="150" rx="130" ry="58" transform="rotate(-27 200 150)" opacity=".72"/><ellipse cx="200" cy="150" rx="130" ry="58" transform="rotate(27 200 150)" opacity=".72"/><circle cx="200" cy="150" r="39" opacity=".64"/><path d="M58 181C111 181 130 205 164 177S207 94 245 117 292 152 342 87" stroke="#edcf8a" stroke-width="2.3"/><circle cx="164" cy="177" r="4.5" fill="#edcf8a" stroke="none"/><circle cx="245" cy="117" r="4.5" fill="#edcf8a" stroke="none"/></g>
+</svg><figcaption><strong>Data, with context.</strong><small>Columbus, Ohio</small></figcaption></figure>
+</div></section>
+<section id="experience" class="panel experience" data-chapter>
+<div class="wrap grid reveal">
+<div><p class="eyebrow">Experience</p><h2>From records to decisions.</h2><p class="lead">Finance operations gave me practice checking whether the records agree before trusting the total.</p></div>
+<div class="timeline">
+<article class="role"><time datetime="2026-05">May 2026–present</time><h3>Compensation &amp; Disbursements Assistant</h3><p class="category">Ohio State University · Fisher College of Business</p><p>Review expense claims and approval records, reconcile transactions, and flag possible duplicate charges before disbursement.</p><ul class="tools"><li>Reconciliation</li><li>Expense review</li><li>Records validation</li></ul></article>
+<article class="role"><time datetime="2026">January–May 2026</time><h3>Data Analytics Extern</h3><p class="category">Extern (Extern.com) · Pfizer project</p><p>Worked on a data analytics project through Extern’s program. Pfizer was the project sponsor, not my employer.</p></article>
+</div></div></section>
+<section id="projects" class="panel projects" data-chapter>
+<div class="wrap reveal">
+<p class="eyebrow">Selected projects</p><h2>Questions worth testing.</h2>
+<p class="lead">One project asks which records can be compared. The other asks how to find the passage that answers a question.</p>
+<div class="project-grid">
+<article class="project">
+<p class="category">Public-data audit · Python &amp; SQL</p><h3>Columbus MRI Price Audit</h3>
+<p>Two hospitals published prices for the same MRI. The audit tests whether the public records also support a comparison for the same insurance plan.</p>
+<div class="demo">
+<div class="view-select" role="group" aria-label="Compare matching rules"><button type="button" data-mode="carrier" aria-pressed="true">Insurer only</button><button type="button" data-mode="exact" aria-pressed="false">Insurer + plan</button></div>
+<div class="demo-result" aria-live="polite" aria-atomic="true"><span class="display" id="match-count">40</span><div><strong id="match-title">Candidate pairings</strong><p id="match-note">Matching by insurer name alone produced five candidates per procedure across eight MRI codes.</p></div></div>
+</div>
+<details><summary>What the price gap means</summary><p>For brain MRI without contrast, the published list prices were $1,782 and $1,961. The $179 difference compares list prices. With zero identical insurer-and-plan labels, the same-plan negotiated difference couldn’t be estimated. These are public disclosures, not patient bills.</p></details>
+</article>
+<article class="project">
+<p class="category">Document retrieval · Gradio</p><h3>PDF Question &amp; Answer App</h3>
+<p>A document interface for asking questions about an uploaded PDF. The app retrieves relevant passages before generating a response.</p>
+<div class="flow" aria-label="Upload PDF, find passages, generate answer"><span>Upload PDF</span><b aria-hidden="true">›</b><span>Find passages</span><b aria-hidden="true">›</b><span>Generate answer</span></div>
+<details><summary>How the app works</summary><p>The Gradio interface connects document retrieval to model backends, including Gemini, Mistral, and Phi-2. Retrieval narrows the context before the model answers. A reply can still be wrong if it retrieves the wrong passage, so the source text matters.</p></details>
+</article>
+</div></div></section>
+<section id="background" class="panel about" data-chapter>
+<div class="wrap grid reveal">
+<div><p class="eyebrow">Background</p><h2>Math that leaves the classroom.</h2><p class="lead">Financial mathematics gives me a way to reason about uncertainty. Working with real records has taught me to check what the numbers can actually support.</p></div>
+<dl class="facts"><div><dt>The Ohio State University</dt><dd>B.S. in Mathematics, financial mathematics · Expected May 2027</dd></div><div><dt>Virginia Tech</dt><dd>Prior undergraduate coursework before transferring to Ohio State</dd></div><div><dt>Interests</dt><dd>Financial analytics, data quality, and tools that make information easier to check</dd></div></dl>
+</div></section>
+<section id="contact" class="panel contact" data-chapter>
+<div class="wrap reveal"><p class="eyebrow">Contact</p><h2>Find me on GitHub.</h2><p class="lead">See my repositories and project updates on my GitHub profile.</p>
+<a class="button" href="https://github.com/wxiao-ly">GitHub · wxiao-ly</a>
+<footer class="end"><span>Winnie Xiao</span><a href="#home">Back to top</a></footer></div></section>
+</main>
+<script>
+(() => {
+  const sections = [...document.querySelectorAll('[data-chapter]')];
+  const links = [...document.querySelectorAll('nav a')];
+  const progress = document.querySelector('.progress');
+  const portfolio = document.querySelector('.folio');
+  const top = document.querySelector('.top');
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let pending = false;
+  function update(){
+    const total = document.documentElement.scrollHeight - window.innerHeight;
+    progress.style.transform = 'scaleX(' + (total > 0 ? Math.max(0,Math.min(1,window.scrollY / total)) : 0) + ')';
+    const marker = top.offsetHeight + window.innerHeight * .27;
+    let chapter = '';
+    for (const section of sections) if (section.getBoundingClientRect().top <= marker) chapter = section.id;
+    if (total > 0 && window.scrollY >= total - 3) chapter = 'contact';
+    for (const link of links) {
+      if (link.hash === '#' + chapter) link.setAttribute('aria-current','location');
+      else link.removeAttribute('aria-current');
+    }
+    if (!reduce.matches) portfolio.style.setProperty('--turn', Math.min(window.scrollY * .035, 18) + 'deg');
+    pending = false;
+  }
+  function queue(){if (!pending){pending=true;requestAnimationFrame(update);}}
+  window.addEventListener('scroll',queue,{passive:true});
+  window.addEventListener('resize',queue);
+  update();
+  if ('IntersectionObserver' in window && !reduce.matches) {
+    document.documentElement.classList.add('js');
+    const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+      if(entry.isIntersecting){entry.target.classList.add('in');observer.unobserve(entry.target);}
+    }),{threshold:.06});
+    document.querySelectorAll('.reveal').forEach(section => observer.observe(section));
+  }
+  const modeButtons = [...document.querySelectorAll('[data-mode]')];
+  const results = {
+    carrier: ['40','Candidate pairings','Matching by insurer name alone produced five candidates per procedure across eight MRI codes.'],
+    exact: ['0','Exact plan matches','Requiring the same insurer and plan removed every candidate. That means the gap cannot be estimated, not that it was $0.']
+  };
+  const outputs = ['match-count','match-title','match-note'].map(id => document.getElementById(id));
+  for (const button of modeButtons) button.addEventListener('click',() => {
+    for(const control of modeButtons) control.setAttribute('aria-pressed',String(control === button));
+    results[button.dataset.mode].forEach((value,i) => {outputs[i].textContent=value;});
+  });
+})();
+</script>
+</body></html>
