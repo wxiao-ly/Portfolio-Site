@@ -29,6 +29,7 @@
 @media(max-width:560px){.hero-foot{grid-template-columns:minmax(0,1fr)}.hero h1{font-size:14.6vw}.hero-meta{font-size:.65rem}}
 .work-jumps{display:flex;flex-wrap:wrap;gap:.6rem 1.25rem;margin:0 0 clamp(1.65rem,4vw,3rem);border-bottom:1px solid var(--rule);padding-bottom:1rem}.work-jumps a,.paper-link{color:var(--pink);text-decoration-thickness:1px;text-underline-offset:.25em}.work-jumps a{min-height:44px;display:inline-flex;align-items:center}.work-group{scroll-margin-top:.7rem}.work-group+.work-group{margin-top:clamp(2.6rem,6vw,5.4rem)}.work-group h3{margin:0 0 1rem;color:var(--pink);font-size:clamp(1.2rem,3vw,1.8rem);letter-spacing:-.03em}.math-paper{border-block:1px solid var(--rule);padding:1.3rem 0;display:grid;grid-template-columns:2.9rem minmax(0,1fr);gap:.55rem}.math-paper .case{padding:0;margin-top:.9rem}.paper-link{display:inline-flex;min-height:44px;gap:.6ch;align-items:center;margin-top:.5rem}.file-note{color:var(--muted);margin-left:1ch}.math-paper h4{margin:0}.math-paper .tag{margin-top:.45rem}.math-paper .case p{margin:0}
 .pulse-research{margin-top:1.4rem;padding-top:1.05rem;border-top:1px solid var(--rule);scroll-margin-top:.7rem}.pulse-research .research-label{color:var(--pink)}.pulse-research h4{margin:.35rem 0 .55rem;color:var(--white);font-size:clamp(1.08rem,2.3vw,1.34rem);line-height:1.2}.research-links{display:flex;flex-wrap:wrap;column-gap:1.25rem}
+.experience .entry-role{margin-top:.5rem;font-size:.9rem;line-height:1.4;color:#65354b}.experience .entry-copy p+p{margin-top:.58rem}.experience .entry-tools{font:600 .71rem/1.55 var(--mono);letter-spacing:.045em;color:#65354b}.experience .entry>span{align-self:start}@media(max-width:750px){.experience .entry-copy{grid-row:2;grid-column:1/-1}.experience .entry>span{grid-column:2;grid-row:1}}
 </style>
 </head>
 <body id="top">
@@ -71,9 +72,18 @@
 </figure>
 </div></section></section>
 <section class="section experience" id="experience" aria-labelledby="experiencetitle"><div class="frame"><div class="section-head" data-rise><div><p class="label">02 / Experience</p><h2 id="experiencetitle">Experience</h2></div></div>
-<article class="entry"><h3>Fisher College of Business</h3><p>Ohio State · Compensation &amp; Disbursements Assistant. Review expenses, check for duplicate charges, and help keep approvals moving.</p><span class="label">May 2026–present</span></article>
-<article class="entry"><h3>Breaking Games</h3><p>Externship through Extern. The project focuses on bringing six CSVs into a SQL database and building a Q4 marketing dashboard.</p><span class="label">Nov. 2026–present</span></article>
-<article class="entry"><h3>Pfizer project</h3><p>Data analytics project completed through Extern.</p><span class="label">Jan.–Nov. 2026</span></article></div></section>
+<article class="entry">
+<div><h3>Ohio State University</h3><p class="entry-role">Compensation &amp; Disbursements Assistant</p></div>
+<div class="entry-copy"><p>Audit faculty reimbursements against itemized receipts before payment. Flag duplicate charges, missing approvals and differences between the amount requested and the supporting documents.</p><p>Classify expenses by account, check them against spending guidelines and track approved disbursements.</p></div>
+<span class="label">May 2026–present</span></article>
+<article class="entry">
+<div><h3>Breaking Games</h3><p class="entry-role">SQL &amp; Database Architecture Extern · Extern</p></div>
+<div class="entry-copy"><p>Design a relational database that combines six source CSVs for weekly sales reporting and a Q4 marketing dashboard.</p><p>The analysis focuses on standardizing traffic sources across ad channels and separating bot traffic from checkout activity so attribution and cart abandonment are easier to interpret.</p><p class="entry-tools">SQL · Relational modeling · Marketing attribution</p></div>
+<span class="label">Nov. 2026–present</span></article>
+<article class="entry">
+<div><h3>Pfizer project</h3><p class="entry-role">Data Analytics Extern · Extern</p></div>
+<div class="entry-copy"><p>Worked on a Python workflow for extracting and indexing drug label text. The project explored sorting regulatory documents by type and retrieving the relevant label passages before generating an answer.</p><p>The evaluation focused on whether answers were accurate and consistent across document types.</p><p class="entry-tools">Python · Document classification · Retrieval evaluation</p></div>
+<span class="label">Jan.–Nov. 2026</span></article></div></section>
 <section class="section frame about" id="about" aria-labelledby="abouttitle"><div class="section-head" data-rise><p class="label">03 / Background</p><h2 id="abouttitle">About</h2></div><div class="copy"><p>At Ohio State I review expenses, check for duplicate charges, and follow up on approvals. I transferred from Virginia Tech and expect to finish my mathematics degree in May 2027.</p><dl class="facts"><div><dt class="label">Education</dt><dd>Ohio State · B.S. in Mathematics, financial mathematics track (expected May 2027)</dd></div><div><dt class="label">Previously</dt><dd>Undergraduate coursework at Virginia Tech</dd></div><div><dt class="label">Tools</dt><dd>SQL, Python, Excel, Gradio</dd></div><div><dt class="label">Interests</dt><dd>Financial risk, public data, and reliable reporting</dd></div></dl></div></section>
 </main><footer class="footer"><div class="frame"><h2>Elsewhere</h2><div class="footerline"><a href="https://github.com/wxiao-ly">GitHub ↗</a><a href="#top">Back to top ↑</a></div></div></footer>
 <script>
