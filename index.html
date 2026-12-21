@@ -28,6 +28,7 @@
 .footer h2{font-size:clamp(2rem,4.5vw,3.4rem)}
 @media(max-width:560px){.hero-foot{grid-template-columns:minmax(0,1fr)}.hero h1{font-size:14.6vw}.hero-meta{font-size:.65rem}}
 .work-jumps{display:flex;flex-wrap:wrap;gap:.6rem 1.25rem;margin:0 0 clamp(1.65rem,4vw,3rem);border-bottom:1px solid var(--rule);padding-bottom:1rem}.work-jumps a,.paper-link{color:var(--pink);text-decoration-thickness:1px;text-underline-offset:.25em}.work-jumps a{min-height:44px;display:inline-flex;align-items:center}.work-group{scroll-margin-top:.7rem}.work-group+.work-group{margin-top:clamp(2.6rem,6vw,5.4rem)}.work-group h3{margin:0 0 1rem;color:var(--pink);font-size:clamp(1.2rem,3vw,1.8rem);letter-spacing:-.03em}.math-paper{border-block:1px solid var(--rule);padding:1.3rem 0;display:grid;grid-template-columns:2.9rem minmax(0,1fr);gap:.55rem}.math-paper .case{padding:0;margin-top:.9rem}.paper-link{display:inline-flex;min-height:44px;gap:.6ch;align-items:center;margin-top:.5rem}.file-note{color:var(--muted);margin-left:1ch}.math-paper h4{margin:0}.math-paper .tag{margin-top:.45rem}.math-paper .case p{margin:0}
+.pulse-research{margin-top:1.4rem;padding-top:1.05rem;border-top:1px solid var(--rule);scroll-margin-top:.7rem}.pulse-research .research-label{color:var(--pink)}.pulse-research h4{margin:.35rem 0 .55rem;color:var(--white);font-size:clamp(1.08rem,2.3vw,1.34rem);line-height:1.2}.research-links{display:flex;flex-wrap:wrap;column-gap:1.25rem}
 </style>
 </head>
 <body id="top">
@@ -50,7 +51,14 @@
 <details id="pulse" name="projects" data-project="pulse" open><summary><span class="label num">01</span><span><span class="row-title">PULSE</span><span class="label tag">B2B basket analysis · Marketplace efficiency</span></span><span class="chevron" aria-hidden="true">+</span></summary>
 <div class="case"><p>Should a wholesaler promote a bundle if suppliers already struggle to fill it? I built PULSE to compare what buyers requested with what suppliers shipped. Across 24,000 simulated orders, 81.3% of unfilled order value came from requests that never found a supplier.</p>
 <p style="margin-top:1em"><b>Tech stack</b> · Python, SQL, pandas, scikit-learn, FastAPI, Redis, Docker and JavaScript</p>
-<div style="display:flex;flex-wrap:wrap;gap:0 1.25rem"><a class="paper-link" href="pulse/">Explore dashboard ↗</a><a class="paper-link" href="https://github.com/wxiao-ly/PULSE">View GitHub ↗</a></div></div></details>
+<div style="display:flex;flex-wrap:wrap;gap:0 1.25rem"><a class="paper-link" href="pulse/">Explore dashboard ↗</a><a class="paper-link" href="https://github.com/wxiao-ly/PULSE">View GitHub ↗</a></div>
+<section class="pulse-research" id="pulse-olist-study" aria-labelledby="pulse-olist-title">
+<p class="label research-label">Research paper · Historical Olist data</p>
+<h4 id="pulse-olist-title">Can We Spot Late Marketplace Orders Before They Ship?</h4>
+<p>Separate from the simulated dashboard, this paper tested two ways to prioritize 5,602 real marketplace orders. At a limit of 50 reviews a day, the logistic model flagged 168 delivery-deadline misses. Sorting by the nearest deadline flagged 167.</p>
+<p><strong>Tech stack</strong> · SQLite, Python, pandas, scikit-learn, Matplotlib and LaTeX</p>
+<div class="research-links"><a class="paper-link" href="papers/pulse-late-marketplace-orders.pdf">Read the research paper <span class="label file-note">(PDF)</span></a><a class="paper-link" href="papers/pulse-replication.zip">Get the replication code <span class="label file-note">(ZIP)</span></a></div>
+</section></div></details>
 <details name="projects" data-project="mri"><summary><span class="label num">02</span><span><span class="row-title">Columbus MRI Price Audit</span><span class="label tag">Public data · SQL · Health care</span></span><span class="chevron" aria-hidden="true">+</span></summary><div class="case"><p>I compared published MRI prices at Ohio State Wexner and OhioHealth Riverside. Across eight MRI codes, I found 40 possible comparisons under the same insurer. None listed the same plan at both hospitals, so I couldn’t make a like-for-like price comparison.</p><a class="paper-link" href="papers/columbus-mri-price-audit.pdf">Read the MRI audit <span class="label file-note">(PDF, 6 pages)</span></a></div></details>
 <details name="projects" data-project="pdf"><summary><span class="label num">03</span><span><span class="row-title">PDF Question Answering</span><span class="label tag">Python · Gradio · Document retrieval</span></span><span class="chevron" aria-hidden="true">+</span></summary><div class="case"><p>A Python and Gradio app for asking questions about a PDF. It finds relevant passages before sending the question to a model. I tried Gemini, Mistral, and Phi-2.</p></div></details>
 </div>
